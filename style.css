@@ -166,6 +166,17 @@ button{
     }
 }
 
+@media (max-width: 768px) {
+    #musicBtn{
+        width: 55px;
+        height: 55px;
+        right: 15px;
+        bottom: 15px;
+        font-size: 22px;
+    }
+}
+
+
 @media(max-width:600px){
 
     h1{
